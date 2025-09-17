@@ -3,7 +3,7 @@ import axios from 'axios'
 // Update this to match your Herd domain
 // Example: http://school-api.test/api
 const api = axios.create({
-  baseURL: 'http://school-api.test/api',
+  baseURL: import.meta.env.VITE_API_URL,
   headers: {
     'Content-Type': 'application/json',
     Accept: 'application/json',

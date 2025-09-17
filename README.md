@@ -1,29 +1,56 @@
-# school-frontend
+---
 
-This template should help get you started developing with Vue 3 in Vite.
+# 📗 Frontend – `README.md`
 
-## Recommended IDE Setup
+```markdown
+# 🏫 School Management Frontend (Vue 3 + Vite)
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+This is the **frontend** for the School Management System.  
+It connects to the Laravel backend API and provides dashboards for Admin, Teacher, and Student roles.  
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 🚀 Features
 
-## Project Setup
+- 🌐 Role-based dashboards:
+  - **Admin** → manage users, classrooms, students
+  - **Teacher** → manage classrooms & students
+  - **Student** → view & update profile
+- 🎨 Vue 3 + Vite + TailwindCSS
+- 🔒 JWT authentication
 
-```sh
+---
+
+## 🛠 Tech Stack
+
+- Vue 3 (Composition API)
+- Vite
+- TailwindCSS
+- Axios
+
+---
+
+## ⚙️ Local Installation
+
+### 1. Clone repo
+
+```bash
+git clone https://github.com/<your-username>/school-frontend.git
+cd school-frontend
+```
+
+### 2. install dependinces
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### 3. Configure environment
 
-```sh
+create .env file from example
+
+### 4. Run dev server
+
+```bash
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
 ```
